@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/jpeg" href="/assets/aistudio/retail360_6cc7ede2.jpg" />
+    <link rel="apple-touch-icon" href="/assets/aistudio/retail360_6cc7ede2.jpg" />
+    <title>Retail360 — Enterprise POS & Business Management</title>
+    <meta name="description" content="Enterprise multi-tenant Point of Sale and Business Management ecosystem with platform administration, business back-office, and employee-authenticated POS terminals." />
+    <meta property="og:title" content="Retail360 — Enterprise POS & Business Management" />
+    <meta property="og:description" content="Enterprise multi-tenant Point of Sale and Business Management ecosystem with platform administration, business back-office, and employee-authenticated POS terminals." />
+    <meta property="og:image" content="/assets/aistudio/retail360_6cc7ede2.jpg" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="/assets/aistudio/retail360_6cc7ede2.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script>
+      (function () {
+        try {
+          var pref = localStorage.getItem('retail360_theme') || 'system';
+          var isDark = pref === 'dark' || (pref === 'system' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          document.documentElement.classList.toggle('dark', isDark);
+          document.documentElement.setAttribute('data-theme', pref);
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F5F6F8] text-[#14263D] dark:bg-[#111B29] dark:text-slate-100 antialiased transition-colors duration-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

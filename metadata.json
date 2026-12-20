@@ -1,0 +1,6 @@
+{
+  "name": "Retail360",
+  "description": "Enterprise multi-tenant Point of Sale and Business Management ecosystem with platform administration, business back-office, and employee-authenticated POS terminals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

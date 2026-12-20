@@ -1,0 +1,88 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-brand-orange: #e87935;
+  --color-brand-orange-hover: #d56724;
+  --color-brand-navy: #14263d;
+  --color-brand-navy-deep: #111b29;
+  --color-brand-navy-surface: #1c2a3b;
+  --color-surface-soft: #f5f6f8;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@keyframes retail360-splash-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.86);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media print {
+  html,
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-receipt {
+    position: fixed;
+    inset: 0;
+    background: #ffffff !important;
+    color: #000000 !important;
+    padding: 12px !important;
+    z-index: 9999;
+    box-shadow: none !important;
+    border: none !important;
+    width: 100% !important;
+    margin: 0 auto !important;
+    overflow: visible !important;
+  }
+  .print-receipt [data-receipt-paper='58mm'] {
+    max-width: 58mm !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+  .print-receipt [data-receipt-paper='80mm'] {
+    max-width: 80mm !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+  .print-receipt [data-receipt-paper='a4'] {
+    max-width: 196mm !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+}
